@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Gestão</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0a07">
+<link rel="icon" href="https://qayvfhxnuraoqfvmwmud.supabase.co/storage/v1/object/public/site/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=1">
+</head>
+<body class="login">
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="Royal, início">
+    <img src="https://qayvfhxnuraoqfvmwmud.supabase.co/storage/v1/object/public/site/logo.webp" alt="" width="31" height="42">
+    <div><b>ROYAL</b><span>Conveniência e Tabacaria</span></div>
+  </a>
+  <div class="topr">
+    <div class="status" id="status"><i></i><span>Conectando</span></div>
+    <a class="me" id="me" href="#ajustes" hidden><i id="me-i"></i><span id="me-nm"></span></a>
+    <a class="gear" href="#ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></a>
+  </div>
+</header>
+<nav class="tabs" aria-label="Seções">
+  <a href="#inicio" data-tab="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Início</a>
+  <a href="#estoque" data-tab="estoque"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Estoque</a>
+  <a href="#comandas" data-tab="comandas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Comandas</a>
+  <a href="#vender" data-tab="vender" class="sell"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6v12M8 6v12M11 6v12M15 6v12M18 6v12M20.5 6v12"/></svg></span><b>Vender</b></a>
+  <a href="#compras" data-tab="compras" data-own><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Compras</a>
+  <a href="#financeiro" data-tab="financeiro" data-own><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16v11H4zM4 11h16M8 15h3"/></svg>Finanças</a>
+  <a href="#analise" data-tab="analise" data-own><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg>Análise</a>
+</nav>
+<main id="view"><p class="empty">Carregando…</p></main>
+<div id="modal" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="foto-in" accept="image/*" capture="environment" hidden>
+<input type="file" id="pf-in" accept="image/*" hidden>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+<script src="base.js?v=1"></script>
+<script src="telas.js?v=1"></script>
+<script src="paginas.js?v=1"></script>
+</body>
+</html>
